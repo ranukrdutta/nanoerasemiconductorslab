@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ranukrdutta.github.io/nanoerasemiconductorslab/sitemap.xml
+# Add your final public sitemap URL after choosing the GitHub Pages repository URL.

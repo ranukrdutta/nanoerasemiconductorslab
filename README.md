@@ -14,11 +14,11 @@ Do not upload only `index.html`. The `assets` folder contains all photographs us
 ## Included
 - `index.html`, `styles.css`, `script.js`
 - `assets/` — founder portrait and locally stored semiconductor research photographs
-- `favicon.svg`, `robots.txt`, `sitemap.xml`
+- `favicon.svg`, `robots.txt`
 
 ## Important content notes
 - Dr. Ranu Dutta's founder portrait is the image supplied for this website by the user.
 - The 20-year statement refers to the founder's scientific experience, not the age of NanoEra.
 - The AI engine, research modules and virtual laboratory are described as development directions unless a feature is explicitly identified as operational. Illustrative photographs do not claim that NanoEra owns or operates the pictured facilities.
 - Verify the contact email and telephone before launch.
-- Canonical URL, sitemap and social-preview image point to https://ranukrdutta.github.io/nanoerasemiconductorslab/. Update them if you move to a custom domain.
+- Add a canonical URL and sitemap only after the final production domain is confirmed.
