@@ -1,23 +1,24 @@
-# NanoEra AI — GitHub Pages Website
+# NanoEra — AI Semiconductor Science & Research Website
 
-A responsive, static website for NanoEra's AI-enabled semiconductor science, engineering and research vision.
+Responsive static website for GitHub Pages. Includes local image assets, SEO metadata, Open Graph/Twitter cards, JSON-LD organisation/founder structured data, favicon, robots.txt and mobile navigation.
 
 ## Publish on GitHub Pages
+1. Extract this ZIP.
+2. Upload all files and the `assets` folder from this directory into the root of your GitHub repository.
+3. Open **Settings → Pages**.
+4. Choose **Deploy from a branch**, select `main` and `/(root)`, then Save.
+5. After GitHub Pages provides the final URL, add that URL as the canonical URL and publish a sitemap if desired.
 
-1. Create a GitHub repository (for example, `nanoera-ai`).
-2. Upload **all contents inside this folder** (`index.html`, `styles.css`, `script.js`, `assets/`, and this README). Do not upload only the ZIP file.
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch `main` and folder `/ (root)`, then click **Save**.
-6. Wait for GitHub Pages to publish the site. The public URL will be shown in Settings → Pages.
+No build step, Node.js, database or backend is required.
 
-No Node.js, build command, database or backend is required. The site is plain HTML, CSS and JavaScript and is compatible with GitHub Pages.
+## Founder profile and factual accuracy
+Founder portrait is cropped from the NanoEra reference graphic supplied by the user. The image is low resolution; replace `assets/founder-ranu-dutta.jpg` with the original high-resolution portrait when available. Founder profile uses the supplied details: Dr. Ranu Dutta, 20 years as a nanomaterials scientist, D.Phil. from the University of Allahabad, postdoctoral research at Michigan Technological University (USA), and DST Young Scientist Award (2011). The 20 years refers to the founder's scientific experience, not the age of NanoEra.
 
-## Important content and image notes
+## Scientific status
+AI systems, virtual labs and research capabilities are explicitly presented as development directions/planned capabilities. The site does not claim that proposed models, facilities, partnerships or experiments are already operational or experimentally validated. Images are illustrative visuals.
 
-- The founder section uses the founder portrait cropped from the NanoEra graphic supplied in the conversation. Replace `assets/founder-ranu-dutta.jpg` with the original high-resolution portrait if you have it.
-- The site links to the founder profile supplied by the user: https://ranukrdutta.github.io/nanoeramedicare/founder.html
-- The founder wording is: **Dr. Ranu Dutta — Founder, NanoEra; 20 years as a nanomaterials scientist, with research experience associated with the University of Allahabad.**
-- The AI laboratories and platform capabilities are described as proposed, planned or under development. Do not present simulations, equipment, certifications, partnerships, experimental results or operational services as completed until they are actually built and verified.
-- The contact email is set to `info@nanoeramedicare.com` based on the supplied NanoEra graphic; verify that this inbox is active before publishing.
-- Google Fonts are loaded from Google Fonts. If unavailable, the site falls back to system sans-serif fonts.
+## Contact details
+Email and phone are taken from the NanoEra reference graphic and should be verified before public launch: `info@nanoeramedicare.com`, `+91 63596 90386`.
+
+
+Revision notes: founder portrait replaced with the user-supplied image; founder biography and credentials section refined; body copy, navigation, cards, and founder-profile typography enlarged for improved readability on desktop and mobile.
