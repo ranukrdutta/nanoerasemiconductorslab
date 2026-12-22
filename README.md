@@ -1,24 +1,18 @@
-# NanoEra — Semiconductor Science, Engineering & Research
+# NanoEra Virtual Semiconductor Research Laboratory
 
-A responsive, static website for GitHub Pages. It uses plain HTML, CSS and JavaScript; no build process, Node.js, database or backend is required.
+A responsive, static HTML/CSS/JavaScript website. No build tools, package installation, database or server-side runtime are required.
 
 ## Publish on GitHub Pages
-1. Extract this ZIP.
-2. Upload **all files and the `assets` folder** to the root of your GitHub repository. `index.html` must be at the repository root.
-3. In GitHub, open **Settings → Pages**.
-4. Under Build and deployment, select **Deploy from a branch**, choose `main` and `/ (root)`, then Save.
-5. Wait for the deployment to finish and open the Pages URL.
+1. Extract this ZIP. You should see `index.html`, `styles.css`, `script.js`, `README.md` and the `assets` folder together at the top level.
+2. In the repository `ranukrdutta/nanoerasemiconductorslab`, upload **all files and the complete assets folder**, preserving the folder structure. Do not upload only the ZIP archive.
+3. Commit the files to the branch configured for GitHub Pages (usually `main`).
+4. In Settings → Pages, publish from the repository root (`/`).
+5. After deployment, test: `https://ranukrdutta.github.io/nanoerasemiconductorslab/assets/hero-wafer.jpg`.
 
-Do not upload only `index.html`. The `assets` folder contains all photographs used by the site. Keep its folder name and file names unchanged.
+All website images are local files referenced with relative paths such as `assets/hero-wafer.jpg`, which work on GitHub project pages. Google Fonts is an optional external enhancement; the site uses system fallbacks if it cannot load.
 
-## Included
-- `index.html`, `styles.css`, `script.js`
-- `assets/` — founder portrait and locally stored semiconductor research photographs
-- `favicon.svg`, `robots.txt`
+## Important scope note
+The interactive deposition demonstrator is an educational, illustrative model—not a validated semiconductor process simulator. The site describes the Virtual Lab as a platform direction and does not claim NanoEra currently operates a semiconductor fabrication facility or validated AI research tools.
 
-## Important content notes
-- Dr. Ranu Dutta's founder portrait is the image supplied for this website by the user.
-- The 20-year statement refers to the founder's scientific experience, not the age of NanoEra.
-- The AI engine, research modules and virtual laboratory are described as development directions unless a feature is explicitly identified as operational. Illustrative photographs do not claim that NanoEra owns or operates the pictured facilities.
-- Verify the contact email and telephone before launch.
-- Add a canonical URL and sitemap only after the final production domain is confirmed.
+## Contact
+info@nanoeramedicare.com | +91 63596 90386
